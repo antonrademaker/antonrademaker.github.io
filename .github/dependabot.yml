@@ -8,6 +8,10 @@ updates:
       timezone: Etc/UTC
     open-pull-requests-limit: 8
     groups:
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
       browser-testing:
         dependency-type: development
         patterns:
