@@ -55,6 +55,10 @@ Blog posts are published as an RSS feed at `/posts/index.xml`. A link is availab
 
 Changes pushed to `main` are validated and deployed by GitHub Actions. The GitHub Pages source is configured as **GitHub Actions**. The live site is [antonrademaker.github.io](https://antonrademaker.github.io/).
 
+CI concurrency is scoped to each pull request or branch, so unrelated updates do not cancel each other's validation runs.
+
+Dependabot groups npm security updates together. Routine npm minor and patch updates are grouped by browser testing, site quality, and Hugo; major npm updates remain separate. GitHub Actions version updates are grouped together.
+
 ## Contributing
 
 This is a personal website maintained by Anton Rademaker, so outside contributions are not generally expected. Bug reports, accessibility findings, and small improvements are welcome when they are clearly scoped. See [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
